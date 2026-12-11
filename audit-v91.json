@@ -1,0 +1,1592 @@
+[
+  {
+    "id": "1.1",
+    "title": "Suy giảm hàm mũ",
+    "integral": 46.78423712706282,
+    "issues": []
+  },
+  {
+    "id": "1.2",
+    "title": "Xả bể hình trụ",
+    "integral": 144.00000000000017,
+    "issues": []
+  },
+  {
+    "id": "1.3",
+    "title": "Tăng trưởng quần thể",
+    "integral": 3162.2466748769843,
+    "issues": []
+  },
+  {
+    "id": "1.4",
+    "title": "Vận tốc ghép đoạn",
+    "integral": 6971.995800000117,
+    "issues": []
+  },
+  {
+    "id": "1.5",
+    "title": "Vận tốc giảm tuyến tính",
+    "integral": 24,
+    "issues": []
+  },
+  {
+    "id": "1.6",
+    "title": "Đường bao vận tốc",
+    "integral": 14.500000000000004,
+    "issues": []
+  },
+  {
+    "id": "1.7",
+    "title": "Chuyển động hai giai đoạn",
+    "integral": 80.00000000000057,
+    "issues": []
+  },
+  {
+    "id": "1.8",
+    "title": "Tích phân hàm bậc hai",
+    "integral": 1.1666665000000003,
+    "issues": []
+  },
+  {
+    "id": "1.9",
+    "title": "Rơi tự do",
+    "integral": 78.40000000000002,
+    "issues": []
+  },
+  {
+    "id": "1.10",
+    "title": "Vận tốc tuyến tính",
+    "integral": 50,
+    "issues": []
+  },
+  {
+    "id": "1.11",
+    "title": "Mười giây cuối",
+    "integral": 83.99999999999977,
+    "issues": []
+  },
+  {
+    "id": "1.12",
+    "title": "Độ cao theo thời gian",
+    "integral": 505.3040816326531,
+    "issues": []
+  },
+  {
+    "id": "1.13",
+    "title": "Vận tốc ba đoạn",
+    "integral": 63.99993599999942,
+    "issues": []
+  },
+  {
+    "id": "1.14",
+    "title": "Tăng tốc rồi giảm tốc",
+    "integral": 167.99983200000005,
+    "issues": []
+  },
+  {
+    "id": "1.15",
+    "title": "Lưu lượng xả",
+    "integral": 11999.999999999998,
+    "issues": []
+  },
+  {
+    "id": "1.16",
+    "title": "Chậu chóp cụt tam giác đều",
+    "integral": 8.082904346005035,
+    "issues": []
+  },
+  {
+    "id": "1.17",
+    "title": "Bồn nón cụt",
+    "integral": 14.660766763949916,
+    "issues": []
+  },
+  {
+    "id": "1.18",
+    "title": "Bơm và xả đồng thời",
+    "integral": 0.3666666277777864,
+    "issues": []
+  },
+  {
+    "id": "1.19",
+    "title": "Bầu đồng hồ chất lỏng",
+    "integral": 508.9380098815464,
+    "issues": []
+  },
+  {
+    "id": "1.20",
+    "title": "Miền parabol và đường ET tại t=3",
+    "integral": 12.020182315743172,
+    "issues": []
+  },
+  {
+    "id": "1.21",
+    "title": "Bể lọc nước",
+    "integral": 450.0000000000001,
+    "issues": []
+  },
+  {
+    "id": "1.22",
+    "title": "Bầu đồng hồ cát",
+    "integral": 300.00000000000006,
+    "issues": []
+  },
+  {
+    "id": "1.23",
+    "title": "Bể cá có nón đặc",
+    "integral": 518.362764280371,
+    "issues": []
+  },
+  {
+    "id": "1.24",
+    "title": "Tích lũy nồng độ",
+    "integral": 16517.08347625001,
+    "issues": []
+  },
+  {
+    "id": "1.25",
+    "title": "Chiều cao cực đại",
+    "integral": 72.30116226666668,
+    "issues": []
+  },
+  {
+    "id": "1.26",
+    "title": "Khán giả trung bình",
+    "integral": 6299.998200000002,
+    "issues": []
+  },
+  {
+    "id": "1.27",
+    "title": "Tích lũy theo chu kỳ",
+    "integral": 219.84014399999978,
+    "issues": []
+  },
+  {
+    "id": "1.28",
+    "title": "Tốc độ tăng chiều cao logarit",
+    "integral": 640.6007063506675,
+    "issues": []
+  },
+  {
+    "id": "1.29",
+    "title": "Tích lũy đa thức",
+    "integral": 3.280050019374996,
+    "issues": []
+  },
+  {
+    "id": "1.30",
+    "title": "Thặng dư tiêu dùng",
+    "integral": 0.4000000000000009,
+    "issues": []
+  },
+  {
+    "id": "1.31",
+    "title": "Giải ngân",
+    "integral": 2000.0010000000009,
+    "issues": []
+  },
+  {
+    "id": "1.32",
+    "title": "Lợi nhuận biên",
+    "integral": -2000.0040000000013,
+    "issues": []
+  },
+  {
+    "id": "1.33",
+    "title": "Khách hàng lũy kế",
+    "integral": 60,
+    "issues": []
+  },
+  {
+    "id": "1.34",
+    "title": "Độ dài cung bậc ba",
+    "integral": 4.0674021508439715,
+    "issues": []
+  },
+  {
+    "id": "2.1",
+    "title": "Mặt cắt bể nước",
+    "integral": 53.999973,
+    "issues": []
+  },
+  {
+    "id": "2.2",
+    "title": "Cổng parabol có lối đi",
+    "integral": 3.3352810751494557,
+    "issues": []
+  },
+  {
+    "id": "2.3",
+    "title": "Bể bơi đoạn parabol",
+    "integral": 18.962943999999975,
+    "issues": []
+  },
+  {
+    "id": "2.4",
+    "title": "Con đường nhiều biên",
+    "integral": 11.42150685312001,
+    "issues": []
+  },
+  {
+    "id": "2.5",
+    "title": "Bảng quảng cáo",
+    "integral": 26.13332189999997,
+    "issues": []
+  },
+  {
+    "id": "2.6",
+    "title": "Miền tiếp tuyến tại cực tiểu",
+    "integral": 957.6956160000004,
+    "issues": []
+  },
+  {
+    "id": "2.7",
+    "title": "Mặt trước ngôi nhà",
+    "integral": 6.666659999999999,
+    "issues": []
+  },
+  {
+    "id": "2.8",
+    "title": "Tấm biển ba đơn giá",
+    "integral": 4.499995500000002,
+    "issues": []
+  },
+  {
+    "id": "2.9",
+    "title": "Biển quảng cáo khoét vòm",
+    "integral": 25.333344,
+    "issues": []
+  },
+  {
+    "id": "2.10",
+    "title": "Cầu vòm tích phân có dấu",
+    "integral": 104.76159999999996,
+    "issues": []
+  },
+  {
+    "id": "2.11",
+    "title": "Góc tam giác đều",
+    "integral": 0.2886752789323804,
+    "issues": []
+  },
+  {
+    "id": "2.12",
+    "title": "Vòm kính",
+    "integral": 15.08492958036837,
+    "issues": []
+  },
+  {
+    "id": "2.13",
+    "title": "Pano và cung tròn",
+    "integral": 8.97214593939339,
+    "issues": []
+  },
+  {
+    "id": "2.14",
+    "title": "Cửa sắt vòm thấp",
+    "integral": 9.166665000000005,
+    "issues": []
+  },
+  {
+    "id": "2.15",
+    "title": "Một ô cửa sơn",
+    "integral": 0.33333325000000036,
+    "issues": []
+  },
+  {
+    "id": "2.16",
+    "title": "Cổng parabol",
+    "integral": 10.666656000000016,
+    "issues": []
+  },
+  {
+    "id": "2.17",
+    "title": "Bốn parabol – một phần tám",
+    "integral": 0.1797378510733943,
+    "issues": []
+  },
+  {
+    "id": "2.18",
+    "title": "Ngũ giác năm parabol",
+    "integral": 3.234347932598781,
+    "issues": []
+  },
+  {
+    "id": "2.19",
+    "title": "Hiệu diện tích sau triệt tiêu",
+    "integral": -0.9980010000000057,
+    "issues": []
+  },
+  {
+    "id": "2.20",
+    "title": "Cánh hoa parabol",
+    "integral": 0.8307688231127616,
+    "issues": []
+  },
+  {
+    "id": "2.21",
+    "title": "Men trắng",
+    "integral": 0.16970545777914398,
+    "issues": []
+  },
+  {
+    "id": "2.22",
+    "title": "Logo cá",
+    "integral": 65.40737056533331,
+    "issues": []
+  },
+  {
+    "id": "2.23",
+    "title": "Hai parabol trên lưới",
+    "integral": 9.759106666666659,
+    "issues": []
+  },
+  {
+    "id": "2.24",
+    "title": "Hiệu bậc ba qua ba giao điểm",
+    "integral": 21.083256250000012,
+    "issues": []
+  },
+  {
+    "id": "2.25",
+    "title": "Nửa lá bên phải",
+    "integral": 1.599998399999998,
+    "issues": []
+  },
+  {
+    "id": "2.26",
+    "title": "Hiệu hai đa thức",
+    "integral": 5.270814062500005,
+    "issues": []
+  },
+  {
+    "id": "2.27",
+    "title": "Hai miền: mô hình chuẩn hóa",
+    "integral": 0.23333310000000013,
+    "issues": []
+  },
+  {
+    "id": "2.28",
+    "title": "Miền bậc ba chứa tam giác",
+    "integral": 6.749993250000003,
+    "issues": []
+  },
+  {
+    "id": "2.29",
+    "title": "Mặt nạ – biên ngoài",
+    "integral": 239.99975999999992,
+    "issues": []
+  },
+  {
+    "id": "2.30",
+    "title": "Ba parabol – lát ngang",
+    "integral": 2.222200447978938,
+    "issues": []
+  },
+  {
+    "id": "2.31",
+    "title": "Hai parabol chung nghiệm",
+    "integral": 5.208328124999996,
+    "issues": []
+  },
+  {
+    "id": "2.32",
+    "title": "Hai đoạn parabol",
+    "integral": 8.429365930296557,
+    "issues": []
+  },
+  {
+    "id": "2.33",
+    "title": "Logo đồng và gỗ",
+    "integral": 1.999992,
+    "issues": []
+  },
+  {
+    "id": "2.34",
+    "title": "Hai miền bằng nhau",
+    "integral": 1.1865234375457691e-7,
+    "issues": []
+  },
+  {
+    "id": "2.35",
+    "title": "Miền phản xạ parabol",
+    "integral": 773.2309398449045,
+    "issues": []
+  },
+  {
+    "id": "2.36",
+    "title": "Chiếc lá nghiêng",
+    "integral": 372.26668916896654,
+    "issues": []
+  },
+  {
+    "id": "2.37",
+    "title": "Đường trượt ghép",
+    "integral": 25.74979353850252,
+    "issues": []
+  },
+  {
+    "id": "2.38",
+    "title": "Tỉ số hai miền bậc ba",
+    "integral": 143.83283200000014,
+    "issues": []
+  },
+  {
+    "id": "2.39",
+    "title": "Giao hai cung parabol",
+    "integral": 0.8999991,
+    "issues": []
+  },
+  {
+    "id": "2.40",
+    "title": "Hai parabol sân",
+    "integral": 136.83690700799983,
+    "issues": []
+  },
+  {
+    "id": "2.41",
+    "title": "Logo cung tròn và parabol",
+    "integral": 8.949646954004285,
+    "issues": []
+  },
+  {
+    "id": "2.42",
+    "title": "Một đoạn parabol của lục giác",
+    "integral": 4.618797534714856,
+    "issues": []
+  },
+  {
+    "id": "2.43",
+    "title": "Parabol qua tâm đường tròn",
+    "integral": 3.999995999999998,
+    "issues": []
+  },
+  {
+    "id": "2.44",
+    "title": "Logo – miền dát bạc",
+    "integral": 1.166664,
+    "issues": []
+  },
+  {
+    "id": "2.45",
+    "title": "Elip tiếp xúc bậc ba",
+    "integral": 25.158004621619472,
+    "issues": []
+  },
+  {
+    "id": "2.46",
+    "title": "Sân hai parabol",
+    "integral": 54.17006784000002,
+    "issues": []
+  },
+  {
+    "id": "2.47",
+    "title": "Hai parabol trong đường tròn",
+    "integral": 79.99992,
+    "issues": []
+  },
+  {
+    "id": "2.48",
+    "title": "Một trong sáu cánh hoa",
+    "integral": 3.999995999999999,
+    "issues": []
+  },
+  {
+    "id": "2.49",
+    "title": "Đường trung điểm vuông–tròn",
+    "integral": 7.6671187711371775,
+    "issues": []
+  },
+  {
+    "id": "2.50",
+    "title": "Bồn hoa – nửa trên",
+    "integral": 7.616510640513992,
+    "issues": []
+  },
+  {
+    "id": "2.51",
+    "title": "Một cánh trong vành khăn",
+    "integral": 21.33331200000004,
+    "issues": []
+  },
+  {
+    "id": "2.52",
+    "title": "Một cánh hoa parabol",
+    "integral": 0.05999994000000003,
+    "issues": []
+  },
+  {
+    "id": "2.53",
+    "title": "Miền hoa bậc ba",
+    "integral": 224.99977500000008,
+    "issues": []
+  },
+  {
+    "id": "2.54",
+    "title": "Bồn hoa sân chữ nhật",
+    "integral": 799.9992000000007,
+    "issues": []
+  },
+  {
+    "id": "2.55",
+    "title": "Một phần khoét parabol",
+    "integral": 13.333319999999999,
+    "issues": []
+  },
+  {
+    "id": "2.56",
+    "title": "Logo ghép cung tròn",
+    "integral": 24.13671364650962,
+    "issues": []
+  },
+  {
+    "id": "2.57",
+    "title": "Bồn hoa khoét tròn",
+    "integral": 4.499995500000002,
+    "issues": []
+  },
+  {
+    "id": "2.58",
+    "title": "Bồn hoa ở góc sân",
+    "integral": 131.24992499999996,
+    "issues": []
+  },
+  {
+    "id": "2.59",
+    "title": "Logo con mắt",
+    "integral": 9.797949173173729,
+    "issues": []
+  },
+  {
+    "id": "2.60",
+    "title": "Tam giác trong đường tròn",
+    "integral": 6.928196302072278,
+    "issues": []
+  },
+  {
+    "id": "2.61",
+    "title": "Cánh hoa trong nửa tròn",
+    "integral": 11.939606846682864,
+    "issues": []
+  },
+  {
+    "id": "2.62",
+    "title": "Đoạn tròn nhỏ",
+    "integral": 4.087486365064185,
+    "issues": []
+  },
+  {
+    "id": "2.63",
+    "title": "Thấu kính trừ hình thoi",
+    "integral": 2.671540600054488,
+    "issues": []
+  },
+  {
+    "id": "2.64",
+    "title": "Chuỗi hình vuông nội tiếp",
+    "integral": 1544.5353143197851,
+    "issues": []
+  },
+  {
+    "id": "2.65",
+    "title": "Huy hiệu",
+    "integral": 9.920305788971271,
+    "issues": []
+  },
+  {
+    "id": "2.66",
+    "title": "Mảnh elip",
+    "integral": 8.945810682619532,
+    "issues": []
+  },
+  {
+    "id": "2.67",
+    "title": "Giao hai elip",
+    "integral": 14.835881896023134,
+    "issues": []
+  },
+  {
+    "id": "2.68",
+    "title": "Ô quan",
+    "integral": 279.5565838318604,
+    "issues": []
+  },
+  {
+    "id": "2.69",
+    "title": "Càng cua: các cung tròn",
+    "integral": 34.490283629546745,
+    "issues": []
+  },
+  {
+    "id": "2.70",
+    "title": "Cánh hoa thấu kính",
+    "integral": 228.31109338220588,
+    "issues": []
+  },
+  {
+    "id": "2.71",
+    "title": "Cổng vòm tròn",
+    "integral": 1.4715083591398443,
+    "issues": []
+  },
+  {
+    "id": "2.72",
+    "title": "Giao hai đĩa – lát ngang",
+    "integral": 0.6986117735962716,
+    "issues": []
+  },
+  {
+    "id": "2.73",
+    "title": "Vườn chữ thập",
+    "integral": 68.87601945111469,
+    "issues": []
+  },
+  {
+    "id": "2.74",
+    "title": "Giao hai elip nghiêng",
+    "integral": 7.5265971674551055,
+    "issues": []
+  },
+  {
+    "id": "2.75",
+    "title": "Đĩa tròn khoét lõm",
+    "integral": 9.698806855989337,
+    "issues": []
+  },
+  {
+    "id": "2.76",
+    "title": "Giao hai elip hẹp",
+    "integral": 6.863443488559798,
+    "issues": []
+  },
+  {
+    "id": "2.77",
+    "title": "Dải hyperbol",
+    "integral": 19.014183856655638,
+    "issues": []
+  },
+  {
+    "id": "2.78",
+    "title": "Parabol và tiệm cận: đề mâu thuẫn",
+    "integral": 10.666656000000014,
+    "issues": []
+  },
+  {
+    "id": "2.79",
+    "title": "Đường sin trong hình chữ nhật",
+    "integral": 7.999973681037624,
+    "issues": []
+  },
+  {
+    "id": "2.80",
+    "title": "Hàm mũ và hàm ngược",
+    "integral": 5.2331118465873825,
+    "issues": []
+  },
+  {
+    "id": "2.81",
+    "title": "Biển phân thức",
+    "integral": 7.171682422704073,
+    "issues": []
+  },
+  {
+    "id": "2.82",
+    "title": "Quỹ tích khoảng cách",
+    "integral": 138.083740623028,
+    "issues": []
+  },
+  {
+    "id": "2.83",
+    "title": "Quỹ tích tiêu điểm",
+    "integral": 3645.8331250000006,
+    "issues": []
+  },
+  {
+    "id": "2.84",
+    "title": "Góc gạch hyperbol",
+    "integral": 274.51508493299923,
+    "issues": []
+  },
+  {
+    "id": "2.85",
+    "title": "Gần tâm hơn cạnh",
+    "integral": 0.43790280930564945,
+    "issues": []
+  },
+  {
+    "id": "2.86",
+    "title": "Dải vuông theo tia",
+    "integral": 43.84183671760902,
+    "issues": []
+  },
+  {
+    "id": "2.87",
+    "title": "Hồ bơi và lát gạch",
+    "integral": 489.63318757227876,
+    "issues": []
+  },
+  {
+    "id": "2.88",
+    "title": "Đường đi rộng đứng 2 m",
+    "integral": 39.99999999999933,
+    "issues": []
+  },
+  {
+    "id": "3.1",
+    "title": "Khối xoay hàm mũ",
+    "integral": 74.91377179107505,
+    "issues": []
+  },
+  {
+    "id": "3.2",
+    "title": "Paraboloid chứa cầu",
+    "integral": 600.047142078763,
+    "issues": []
+  },
+  {
+    "id": "3.3",
+    "title": "Khối xoay căn logarit",
+    "integral": 7.995908994514269,
+    "issues": []
+  },
+  {
+    "id": "3.4",
+    "title": "Khối xoay đa thức",
+    "integral": 91.89166287191965,
+    "issues": []
+  },
+  {
+    "id": "3.5",
+    "title": "Bình hoa",
+    "integral": 18.849570058705698,
+    "issues": []
+  },
+  {
+    "id": "3.6",
+    "title": "Bình thủy tinh ghép hai cung",
+    "integral": 66.94501234221273,
+    "issues": []
+  },
+  {
+    "id": "3.7",
+    "title": "Lòng cối paraboloid",
+    "integral": 18849.555921538755,
+    "issues": []
+  },
+  {
+    "id": "3.8",
+    "title": "Thùng kem",
+    "integral": 28274.333882308132,
+    "issues": []
+  },
+  {
+    "id": "3.9",
+    "title": "Thùng đường sinh cung tròn",
+    "integral": 12957.699493314649,
+    "issues": []
+  },
+  {
+    "id": "3.10",
+    "title": "Thùng đường sinh parabol",
+    "integral": 425162.08012209565,
+    "issues": []
+  },
+  {
+    "id": "3.11",
+    "title": "Đồi paraboloid",
+    "integral": 21362830.044410594,
+    "issues": []
+  },
+  {
+    "id": "3.12",
+    "title": "Bình hoa bậc ba",
+    "integral": 15.342879952682134,
+    "issues": []
+  },
+  {
+    "id": "3.13",
+    "title": "Ly parabol",
+    "integral": 157.07963267948966,
+    "issues": []
+  },
+  {
+    "id": "3.14",
+    "title": "Quả bóng đường sinh parabol",
+    "integral": 3389.5690337097594,
+    "issues": []
+  },
+  {
+    "id": "3.15",
+    "title": "Ngôi sao bốn cánh quay",
+    "integral": 30.997081025714127,
+    "issues": []
+  },
+  {
+    "id": "3.16",
+    "title": "Tứ giác cong quay",
+    "integral": 38.572630021216774,
+    "issues": []
+  },
+  {
+    "id": "3.17",
+    "title": "Biên hyperbol quay",
+    "integral": 37.69917048593284,
+    "issues": []
+  },
+  {
+    "id": "3.18",
+    "title": "Khối xoay hai cung",
+    "integral": 12.828170002158316,
+    "issues": []
+  },
+  {
+    "id": "3.19",
+    "title": "Hai cung phần tư đường tròn",
+    "integral": 98.12012527306486,
+    "issues": []
+  },
+  {
+    "id": "3.20",
+    "title": "Elip khoan lỗ",
+    "integral": 6.189167352026478,
+    "issues": []
+  },
+  {
+    "id": "3.21",
+    "title": "Khối eo và hai hõm nón",
+    "integral": 3679.420414644141,
+    "issues": []
+  },
+  {
+    "id": "3.22",
+    "title": "Vành xuyến và phần loại",
+    "integral": 710.5877264947882,
+    "issues": []
+  },
+  {
+    "id": "3.23",
+    "title": "Ellipsoid trừ khối cầu",
+    "integral": 75.39834934986114,
+    "issues": []
+  },
+  {
+    "id": "3.24",
+    "title": "Hai hyperbol đồng dạng",
+    "integral": 282.7433388230815,
+    "issues": []
+  },
+  {
+    "id": "3.25",
+    "title": "Miền giữa hai cung tròn",
+    "integral": 134.930238155409,
+    "issues": []
+  },
+  {
+    "id": "3.26",
+    "title": "Mũ trụ và phần cong",
+    "integral": 3141.5924218868186,
+    "issues": []
+  },
+  {
+    "id": "3.27",
+    "title": "Vành xuyến",
+    "integral": 14803.910968641392,
+    "issues": []
+  },
+  {
+    "id": "3.28",
+    "title": "Đôn đồng",
+    "integral": 21337.70484300362,
+    "issues": []
+  },
+  {
+    "id": "3.29",
+    "title": "Loa rỗng",
+    "integral": 304.7408309020961,
+    "issues": []
+  },
+  {
+    "id": "4.1",
+    "title": "Tường cong kéo dài",
+    "integral": 20.000008000000012,
+    "issues": []
+  },
+  {
+    "id": "4.2",
+    "title": "Hai parabol nối trơn",
+    "integral": 69.99999999999997,
+    "issues": []
+  },
+  {
+    "id": "4.3",
+    "title": "Thiết diện chữ nhật",
+    "integral": 5.410107269767567,
+    "issues": []
+  },
+  {
+    "id": "4.4",
+    "title": "Gầu xúc",
+    "integral": 127999.87200000003,
+    "issues": []
+  },
+  {
+    "id": "4.5",
+    "title": "Thiết diện lục giác đều",
+    "integral": 147.22440524589464,
+    "issues": []
+  },
+  {
+    "id": "4.6",
+    "title": "Chóp cụt thiết diện cong",
+    "integral": 497.77781333333314,
+    "issues": []
+  },
+  {
+    "id": "4.7",
+    "title": "Lều thiết diện chữ nhật",
+    "integral": 8.999746770693577,
+    "issues": []
+  },
+  {
+    "id": "4.8",
+    "title": "Thiết diện tam giác đều",
+    "integral": 2.309398767357428,
+    "issues": []
+  },
+  {
+    "id": "4.9",
+    "title": "Lều thiết diện vuông",
+    "integral": 7.999999999999997,
+    "issues": []
+  },
+  {
+    "id": "4.10",
+    "title": "Bánh Taco uốn cong",
+    "integral": 710.6481046128893,
+    "issues": []
+  },
+  {
+    "id": "4.11",
+    "title": "Núi chân elip",
+    "integral": 7111103.999999999,
+    "issues": []
+  },
+  {
+    "id": "4.12",
+    "title": "Đường hầm đáy hình thang",
+    "integral": 1166.6667499999987,
+    "issues": []
+  },
+  {
+    "id": "4.13",
+    "title": "Mái sân vận động",
+    "integral": 115586.14058971022,
+    "issues": []
+  },
+  {
+    "id": "4.14",
+    "title": "Tòa nhà thiết diện vuông",
+    "integral": 8976.008459998704,
+    "issues": []
+  },
+  {
+    "id": "4.15",
+    "title": "Giao nón và trụ",
+    "integral": 7.0205477108184,
+    "issues": []
+  },
+  {
+    "id": "4.16",
+    "title": "Nón cắt dọc",
+    "integral": 33.196033426334864,
+    "issues": []
+  },
+  {
+    "id": "4.17",
+    "title": "Giao hai trụ vuông góc",
+    "integral": 666.6659999999995,
+    "issues": []
+  },
+  {
+    "id": "4.18",
+    "title": "Khối cầu cắt hai đầu",
+    "integral": 31827.456356949,
+    "issues": []
+  },
+  {
+    "id": "4.19",
+    "title": "Bể cá thành dày",
+    "integral": 1145.1617797172075,
+    "issues": []
+  },
+  {
+    "id": "4.20",
+    "title": "Chân đế chóp cụt",
+    "integral": 119.9400022499999,
+    "issues": []
+  },
+  {
+    "id": "4.21",
+    "title": "Hồ lô hai cầu",
+    "integral": 10157.806363680074,
+    "issues": []
+  },
+  {
+    "id": "4.22",
+    "title": "Hợp hai cầu",
+    "integral": 57.614082772471086,
+    "issues": []
+  },
+  {
+    "id": "4.23",
+    "title": "Ly và nắp cầu",
+    "integral": 790.5605710775625,
+    "issues": []
+  },
+  {
+    "id": "4.24",
+    "title": "Nước trong cốc nghiêng",
+    "integral": 426.6546617217696,
+    "issues": []
+  },
+  {
+    "id": "4.25",
+    "title": "Dầu trong bồn trụ ngang",
+    "integral": 12.637039021427206,
+    "issues": []
+  },
+  {
+    "id": "4.26",
+    "title": "Bình chứa nước",
+    "integral": 8109.471568638197,
+    "issues": []
+  },
+  {
+    "id": "5.1",
+    "title": "Khoảng cách hai điểm",
+    "integral": -0.000030375000004308206,
+    "issues": []
+  },
+  {
+    "id": "5.2",
+    "title": "Lòng máng gỗ parabol",
+    "integral": 71.99929451451764,
+    "issues": []
+  },
+  {
+    "id": "5.3",
+    "title": "Vòm bê tông rỗng",
+    "integral": 4.799981196000001,
+    "issues": []
+  },
+  {
+    "id": "5.4",
+    "title": "Hai điểm tiếp xúc đồ thị",
+    "integral": 2.6666720000000024,
+    "issues": []
+  },
+  {
+    "id": "5.5",
+    "title": "Bình trụ hai nắp cong",
+    "integral": 138229.67463409205,
+    "issues": []
+  },
+  {
+    "id": "5.6",
+    "title": "Khoang gầu xúc",
+    "integral": 1066.6655999999998,
+    "issues": []
+  },
+  {
+    "id": "5.7",
+    "title": "Miền giao hai sóng sin",
+    "integral": 0.6666660097414997,
+    "issues": []
+  },
+  {
+    "id": "5.8",
+    "title": "Parabol đổi dấu",
+    "integral": 0.00000450000000022416,
+    "issues": []
+  },
+  {
+    "id": "5.9",
+    "title": "Khối xoay từ hình vuông",
+    "integral": 60.31878001079365,
+    "issues": []
+  },
+  {
+    "id": "5.10",
+    "title": "So sánh hai hàm tích lũy",
+    "integral": 12.916593749999986,
+    "issues": []
+  },
+  {
+    "id": "5.11",
+    "title": "Bốn miền parabol trong hình vuông",
+    "integral": 5.999994000000007,
+    "issues": []
+  },
+  {
+    "id": "5.12",
+    "title": "Quả bơ và hạt",
+    "integral": 166.5083889273593,
+    "issues": []
+  },
+  {
+    "id": "5.13",
+    "title": "Lều vòm parabol",
+    "integral": 13.333328000000016,
+    "issues": []
+  },
+  {
+    "id": "5.14",
+    "title": "Khinh khí cầu",
+    "integral": 3106.110349417434,
+    "issues": []
+  },
+  {
+    "id": "5.15",
+    "title": "Cửa sổ tích phân",
+    "integral": 18.666623999999995,
+    "issues": []
+  },
+  {
+    "id": "5.16",
+    "title": "Tăng lợi nhuận",
+    "integral": 75.41664062500033,
+    "issues": []
+  },
+  {
+    "id": "5.17",
+    "title": "Chỏm cầu ngập ở bán kính tối ưu",
+    "integral": 3619.1138321567555,
+    "issues": []
+  },
+  {
+    "id": "5.18",
+    "title": "Độ dài hình chiếu",
+    "integral": 0.23205083653683387,
+    "issues": []
+  },
+  {
+    "id": "5.19",
+    "title": "Cổ áo parabol",
+    "integral": 399.9996000000003,
+    "issues": []
+  },
+  {
+    "id": "5.20",
+    "title": "Bóng bán cầu: diện tích lát",
+    "integral": 0.4565683810126821,
+    "issues": []
+  },
+  {
+    "id": "5.21",
+    "title": "Giao trụ và lăng trụ",
+    "integral": 7.233042511186157,
+    "issues": []
+  },
+  {
+    "id": "5.22",
+    "title": "Tứ diện sau khi quay",
+    "integral": 2.9619234397332255,
+    "issues": []
+  },
+  {
+    "id": "5.23",
+    "title": "Chén paraboloid rỗng",
+    "integral": 5010.8402824757195,
+    "issues": []
+  },
+  {
+    "id": "5.24",
+    "title": "Kênh parabol",
+    "integral": 13.333319999999999,
+    "issues": []
+  },
+  {
+    "id": "5.25",
+    "title": "Hệ số góc tiếp tuyến",
+    "integral": 8.772600128512144,
+    "issues": []
+  },
+  {
+    "id": "5.26",
+    "title": "Khối thiết diện hình bình hành",
+    "integral": 0.49999999999999994,
+    "issues": []
+  },
+  {
+    "id": "5.27",
+    "title": "Khuôn trụ rỗng",
+    "integral": 1168.7173550859143,
+    "issues": []
+  },
+  {
+    "id": "5.28",
+    "title": "Bình hoa đường sinh bậc ba",
+    "integral": 7134.120181007669,
+    "issues": []
+  },
+  {
+    "id": "5.29",
+    "title": "Khối xoay quỹ tích tâm nội tiếp",
+    "integral": 0.16638184492107042,
+    "issues": []
+  },
+  {
+    "id": "5.30",
+    "title": "Tích hai độ dài cung",
+    "integral": 15503.138340149926,
+    "issues": []
+  },
+  {
+    "id": "5.31",
+    "title": "Nước quanh viên cầu",
+    "integral": 150.79644737231007,
+    "issues": []
+  },
+  {
+    "id": "5.32",
+    "title": "Cọc buộc tàu ghép ba phần",
+    "integral": 140.34790733205668,
+    "issues": []
+  },
+  {
+    "id": "5.33",
+    "title": "Bán elip tại chiều cao tối ưu",
+    "integral": 36.275978215687545,
+    "issues": []
+  },
+  {
+    "id": "5.34",
+    "title": "Tang cuốn cáp rỗng",
+    "integral": 60394.06403136383,
+    "issues": []
+  },
+  {
+    "id": "5.35",
+    "title": "Miền trị tuyệt đối tại cực tiểu",
+    "integral": 0.12419391377121064,
+    "issues": []
+  },
+  {
+    "id": "5.36",
+    "title": "Bể nón chứa nước",
+    "integral": 37.69913069263347,
+    "issues": []
+  },
+  {
+    "id": "5.37",
+    "title": "Hiệu vận tốc ghép đoạn",
+    "integral": -0.5625045000000005,
+    "issues": []
+  },
+  {
+    "id": "5.38",
+    "title": "Vòi phun rỗng",
+    "integral": 220779.66671370092,
+    "issues": []
+  },
+  {
+    "id": "5.39",
+    "title": "Tốc độ lợi nhuận ghép đoạn",
+    "integral": 291.0046339569907,
+    "issues": []
+  },
+  {
+    "id": "5.40",
+    "title": "Lượng chất tan tích lũy",
+    "integral": 375.00001501415653,
+    "issues": []
+  },
+  {
+    "id": "5.41",
+    "title": "Hai vật gặp nhau cùng vận tốc",
+    "integral": 2.956187337564871e-17,
+    "issues": []
+  },
+  {
+    "id": "5.42",
+    "title": "Hiệu diện tích tại cực đại",
+    "integral": 0.6666665000000007,
+    "issues": []
+  },
+  {
+    "id": "5.43",
+    "title": "Dây cung và parabol",
+    "integral": 5.333328000000008,
+    "issues": []
+  },
+  {
+    "id": "5.44",
+    "title": "Khối xoay bao đoạn thẳng",
+    "integral": 0.4193338845954631,
+    "issues": []
+  },
+  {
+    "id": "5.45",
+    "title": "Vận tốc tại ngưỡng gặp nhau",
+    "integral": 17.999986499999967,
+    "issues": []
+  },
+  {
+    "id": "5.46",
+    "title": "Dây cung tại tham số tối ưu",
+    "integral": 6.633158345705575,
+    "issues": []
+  },
+  {
+    "id": "5.47",
+    "title": "Tích phân hàm từ phương trình sai phân",
+    "integral": 2.357143524930364,
+    "issues": []
+  },
+  {
+    "id": "5.48",
+    "title": "Tổng tốc độ trên đường tròn",
+    "integral": 350.0000000000001,
+    "issues": []
+  },
+  {
+    "id": "5.49",
+    "title": "Hộp quay quanh đường chéo",
+    "integral": 8.377584598362992,
+    "issues": []
+  },
+  {
+    "id": "5.50",
+    "title": "Cổng parabol tám lớp",
+    "integral": 3.3352810751494557,
+    "issues": []
+  },
+  {
+    "id": "5.51",
+    "title": "Lòng bát bán elip",
+    "integral": 804.2475182570572,
+    "issues": []
+  },
+  {
+    "id": "5.52",
+    "title": "Đa thức vận tốc",
+    "integral": 1958.4149759917057,
+    "issues": []
+  },
+  {
+    "id": "5.53",
+    "title": "Quỹ tích tâm đường tròn",
+    "integral": 2.666664000000004,
+    "issues": []
+  },
+  {
+    "id": "5.54",
+    "title": "Ba vận tốc cùng quãng đường",
+    "integral": -0.000004000000000174959,
+    "issues": []
+  },
+  {
+    "id": "5.55",
+    "title": "Tam giác trừ quạt: diện tích lát",
+    "integral": 1.7402964422941456,
+    "issues": []
+  },
+  {
+    "id": "5.56",
+    "title": "Hai paraboloid đồng trục",
+    "integral": 37.69911184307751,
+    "issues": []
+  },
+  {
+    "id": "5.57",
+    "title": "Diện tích tam giác theo thời gian",
+    "integral": 2.500000000000002,
+    "issues": []
+  },
+  {
+    "id": "5.58",
+    "title": "Đinh tán: kích thước minh họa",
+    "integral": 14529.850384648138,
+    "issues": []
+  },
+  {
+    "id": "5.59",
+    "title": "Vận tốc đổi chiều hai lần",
+    "integral": 1.00000259409375,
+    "issues": []
+  },
+  {
+    "id": "5.60",
+    "title": "Khán giả trung bình",
+    "integral": 6299.998200000002,
+    "issues": []
+  },
+  {
+    "id": "T.1",
+    "title": "Tổng Riemann",
+    "integral": 4.666667999999992,
+    "issues": []
+  },
+  {
+    "id": "T.2",
+    "title": "Đổi dấu và đổi biên",
+    "integral": 0.499998,
+    "issues": []
+  },
+  {
+    "id": "T.3",
+    "title": "Cổng parabol khoét cửa",
+    "integral": 10.00598400000001,
+    "issues": []
+  },
+  {
+    "id": "T.4",
+    "title": "Lát ngang và phân lớp",
+    "integral": 5.333332000000006,
+    "issues": []
+  },
+  {
+    "id": "T.5",
+    "title": "Đối xứng bốn miền",
+    "integral": 2.666664000000004,
+    "issues": []
+  },
+  {
+    "id": "T.6",
+    "title": "Giao đường tròn và parabol",
+    "integral": 3.350001711862043,
+    "issues": []
+  },
+  {
+    "id": "T.7",
+    "title": "Giao hai đường tròn",
+    "integral": 4.913330817520256,
+    "issues": []
+  },
+  {
+    "id": "T.8",
+    "title": "Phân thức và đường ngang",
+    "integral": 1.272590128488435,
+    "issues": []
+  },
+  {
+    "id": "T.9",
+    "title": "Quỹ tích tiêu điểm",
+    "integral": 10.666663999999997,
+    "issues": []
+  },
+  {
+    "id": "T.10",
+    "title": "Cực trị hình chữ nhật",
+    "integral": 7.9999920000000015,
+    "issues": []
+  },
+  {
+    "id": "T.11",
+    "title": "Lát quạt cực",
+    "integral": 12.566370614359158,
+    "issues": []
+  },
+  {
+    "id": "T.12",
+    "title": "Hiệu hai bán kính cực",
+    "integral": 1.9132216887098314,
+    "issues": []
+  },
+  {
+    "id": "T.13",
+    "title": "Dải ngoài hình vuông",
+    "integral": 43.84183671760902,
+    "issues": []
+  },
+  {
+    "id": "T.14",
+    "title": "Trung điểm theo tia",
+    "integral": 4.896331875722796,
+    "issues": []
+  },
+  {
+    "id": "T.15",
+    "title": "Thiết diện chữ nhật",
+    "integral": 12,
+    "issues": []
+  },
+  {
+    "id": "T.16",
+    "title": "Phương pháp đĩa",
+    "integral": 65.9734598625525,
+    "issues": []
+  },
+  {
+    "id": "T.17",
+    "title": "Vành khăn quanh trục dịch",
+    "integral": 77.49262297733853,
+    "issues": []
+  },
+  {
+    "id": "T.18",
+    "title": "Bình ghép trơn",
+    "integral": 66.94501234221273,
+    "issues": []
+  },
+  {
+    "id": "T.19",
+    "title": "Vỏ trụ và vành khăn tương đương",
+    "integral": 56.54865362744934,
+    "issues": []
+  },
+  {
+    "id": "T.20",
+    "title": "Thiết diện tam giác đều",
+    "integral": 18.475190138859425,
+    "issues": []
+  },
+  {
+    "id": "T.21",
+    "title": "Đường hầm parabol",
+    "integral": 84.44444666666665,
+    "issues": []
+  },
+  {
+    "id": "T.22",
+    "title": "Cầu khoan lỗ",
+    "integral": 268.0823050237554,
+    "issues": []
+  },
+  {
+    "id": "T.23",
+    "title": "Giao hai trụ vuông góc",
+    "integral": 143.99985600000005,
+    "issues": []
+  },
+  {
+    "id": "T.24",
+    "title": "Bồn trụ ngang",
+    "integral": 2.527373430156934,
+    "issues": []
+  },
+  {
+    "id": "T.25",
+    "title": "Cốc nghiêng",
+    "integral": 63.99819925826549,
+    "issues": []
+  },
+  {
+    "id": "T.26",
+    "title": "Dung tích và tốc độ dâng",
+    "integral": 54.45428103980348,
+    "issues": []
+  },
+  {
+    "id": "T.27",
+    "title": "Cardioid",
+    "integral": 4.71238898038468,
+    "issues": []
+  },
+  {
+    "id": "T.28",
+    "title": "Hoa ba cánh: một cánh",
+    "integral": 0.2617993877991496,
+    "issues": []
+  }
+]
